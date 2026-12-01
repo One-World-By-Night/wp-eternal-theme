@@ -15,7 +15,7 @@ if ( function_exists( 'elementor_theme_do_location' ) && elementor_theme_do_loca
 		<main id="content" role="main">
 			<article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
 				<header>
-					<?php the_title( '<h1>', '</h1>' ); ?>
+					<?php the_title( '<h1 class="entry-title">', '</h1>' ); ?>
 				</header>
 				<div class="entry-content">
 					<?php

@@ -2,7 +2,7 @@
 
 The WordPress theme used across all One World by Night websites.
 
-**Version:** 2.3.4
+**Version:** 2.3.5
 **Deployed to:** all OWBN sites
 
 ## What It Does
