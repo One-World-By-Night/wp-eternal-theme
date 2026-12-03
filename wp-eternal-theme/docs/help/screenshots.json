@@ -7,7 +7,7 @@
 	"accounts": {
 		"archie": "Dana Whitfield, site admin"
 	},
-	"notes": "Captured from the help sandbox (~/owbn/_localwp-oat/help), which runs the theme without Elementor, BetterDocs or TablePress; only the plugin installer has a shot. English-only screens; the Portuguese pages reuse the image with Portuguese alt text.",
+	"notes": "Captured from the help sandbox (~/owbn/_sandboxes/_localwp-oat/help), which runs the theme without Elementor, BetterDocs or TablePress; only the plugin installer has a shot. English-only screens; the Portuguese pages reuse the image with Portuguese alt text.",
 	"pages": {
 		"required-plugins": [
 			{
